@@ -1,533 +1,294 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>ICISML 2027 - Home | PSIT Kanpur</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-  />
-  <style>
-    /* Ticker is currently hidden (markup commented out below).
-       Set --ticker-height back to 44px when the ticker is re-enabled. */
-    :root { --ticker-height: 0px; }
-
-    /* Ticker */
-    .ticker {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: var(--ticker-height);
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-      z-index: 60;
-      background: #991b1b; /* dark red */
-      color: #fff;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
-      font-weight: 600;
-    }
-    .ticker__track {
-      display: inline-block;
-      white-space: nowrap;
-      will-change: transform;
-      animation: ticker-scroll 25s linear infinite;
-      padding-left: 100%;
-    }
-    @keyframes ticker-scroll {
-      0% { transform: translateX(0%); }
-      100% { transform: translateX(-100%); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .ticker__track { animation: none; transform: translateX(0); padding-left: 1rem; }
-    }
-
-    /* push page content below the fixed ticker */
-    body { padding-top: calc(var(--ticker-height) + 0px); }
-
-    /* strike helper for better visibility */
-    .strike { text-decoration-thickness: 3px; text-decoration-style: solid; text-decoration-color: rgba(220,38,38,0.9); }
-
-    /* Hero styles */
-    .hero {
-      position: relative;
-      height: 100vh;
-      background-size: cover;
-      background-position: center;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      color: #fff;
-    }
-    .hero::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      height: 100%;
-      width: 100%;
-      background-color: rgba(0, 0, 0, 0.45);
-      z-index: 1;
-    }
-    .hero-content {
-      position: relative;
-      z-index: 2;
-    }
-
-    /* small style adjustments for gallery images */
-    .gallery-item img { transition: transform 0.3s ease; }
-    .gallery-item img:hover { transform: scale(1.02); }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICISAML 2027 – Home | University of Florida</title>
+  <meta name="description" content="1st International Conference on Intelligent Systems and Advanced Machine Learning (ICISAML 2027), 10–11 September 2027, University of Florida, Gainesville, USA. Hybrid mode." />
+  <meta name="theme-color" content="#1c1240" />
+  <meta property="og:title" content="ICISAML 2027 – Home | University of Florida" />
+  <meta property="og:description" content="1st International Conference on Intelligent Systems and Advanced Machine Learning (ICISAML 2027), 10–11 September 2027, University of Florida, Gainesville, USA. Hybrid mode." />
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/University_Auditorium%2C_University_of_Florida.jpg/1280px-University_Auditorium%2C_University_of_Florida.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e23ad6'/%3E%3Cstop offset='.5' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2312c9e0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='12' fill='url(%23g)'/%3E%3Cg stroke='white' stroke-width='3.5' stroke-linecap='round' fill='white'%3E%3Cpath d='M18 20l14 12 14-12M18 44l14-12 14 12' fill='none'/%3E%3Ccircle cx='18' cy='20' r='4.5'/%3E%3Ccircle cx='46' cy='20' r='4.5'/%3E%3Ccircle cx='18' cy='44' r='4.5'/%3E%3Ccircle cx='46' cy='44' r='4.5'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/site.css?v=202612151117" />
 </head>
-<body class="bg-white">
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- TOP TICKER: PAPER SUBMISSION IS CLOSED -->
-  <!-- <div class="ticker" role="status" aria-live="polite">
+  <!-- ANNOUNCEMENT BAR (hidden). To switch on: uncomment, and set --ticker-height: 40px in css/site.css.
+  <div class="ticker" role="status" aria-live="polite">
     <div class="ticker__track" aria-hidden="true">
-     Accepted papers will be submitted for inclusion into IEEE Xplore subject to meeting IEEE Xplore’s scope and quality requirements.- Accepted papers will be submitted for inclusion into IEEE Xplore subject to meeting IEEE Xplore’s scope and quality requirements.- Accepted papers will be submitted for inclusion into IEEE Xplore subject to meeting IEEE Xplore’s scope and quality requirements.
+      Your announcement text here.
     </div>
-    <div class="sr-only">Paper submission is closed.</div>
-  </div> -->
+    <div class="sr-only">Your announcement text here.</div>
+  </div>
+  -->
 
-  <!-- Navigation Bar -->
-  <header class="bg-blue-800 text-white">
-    <div class="container mx-auto flex justify-between items-center py-4 px-4">
-      <!-- Logo / Title -->
-      <div class="text-xl font-bold">
-        <a href="#">
-          <img src="./assets/img/icsml.jpg" alt="ICISML Logo" class="h-10">
-        </a>
-      </div>
-
-      <!-- Desktop Navigation -->
-      <nav class="hidden md:block">
-        <ul class="flex space-x-6">
-          <li><a href="index.html" class="hover:text-gray-300 underline">Home</a></li>
-          <li><a href="call-for-papers.html" class="hover:text-gray-300">Call for Papers</a></li>
-          <li><a href="publication.html" class="hover:text-gray-300">Publication</a></li>
-          <li><a href="registration.html" class="hover:text-gray-300">Registration</a></li>
-          <li><a href="authors.html" class="hover:text-gray-300">Authors</a></li>
-          <li><a href="speakers.html" class="hover:text-gray-300">Speakers</a></li>
-          <li><a href="committee.html" class="hover:text-gray-300">Committee</a></li>
-          <li><a href="contact.html" class="hover:text-gray-300">Contact</a></li>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="ICISAML 2027 home">
+        <img src="assets/img/icisaml-logo.png" srcset="assets/img/icisaml-logo@2x.png 2x" alt="ICISAML" width="175" height="40" class="brand__logo" />
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="call-for-papers.html">Call for Papers</a></li>
+          <li><a href="publication.html">Publication</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="authors.html">Authors</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="committee.html">Committee</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
-
-      <!-- Mobile Menu Button -->
-      <button
-        class="md:hidden focus:outline-none"
-        onclick="document.getElementById('mobile-menu').classList.toggle('hidden')"
-        aria-controls="mobile-menu"
-        aria-expanded="false"
-      >
-        <svg
-          class="w-6 h-6 text-white-800"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          viewBox="0 0 24 24"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16M4 12h16M4 19h16" />
-        </svg>
-        <span class="sr-only">Open mobile menu</span>
+      <button class="menu-btn" type="button" aria-controls="mobile-nav" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <span class="sr-only">Open menu</span>
       </button>
     </div>
   </header>
-
-  <!-- Mobile Navigation -->
-  <div id="mobile-menu" class="bg-blue-900 text-white hidden">
-    <ul class="p-4 space-y-2">
-      <li><a href="index.html" class="block hover:bg-blue-800 p-2 underline">Home</a></li>
-      <li><a href="call-for-papers.html" class="block hover:bg-blue-800 p-2">Call for Papers</a></li>
-      <li><a href="publication.html" class="block hover:bg-blue-800 p-2">Publication</a></li>
-      <li><a href="registration.html" class="block hover:bg-blue-800 p-2">Registration</a></li>
-      <li><a href="authors.html" class="block hover:bg-blue-800 p-2">Authors</a></li>
-      <li><a href="speakers.html" class="block hover:bg-blue-800 p-2">Speakers</a></li>
-      <li><a href="committee.html" class="block hover:bg-blue-800 p-2">Committee</a></li>
-      <li><a href="contact.html" class="block hover:bg-blue-800 p-2">Contact</a></li>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="call-for-papers.html">Call for Papers</a></li>
+          <li><a href="publication.html">Publication</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="authors.html">Authors</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="committee.html">Committee</a></li>
+          <li><a href="contact.html">Contact</a></li>
     </ul>
-  </div>
+  </nav>
 
-  <!-- Hero / CTA Section (centered content) -->
-  <section class="hero" style="background-image: url('./assets/img/IMGL2890.jpg');">
-    <div class="hero-content max-w-2xl px-4 text-center">
-      <!-- Logo (optional) -->
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB-_QidvHAPCl36XvcukVCw_eiBViPlNhmIQ&s" alt="NITM Logo" class="mx-auto mb-4 w-24 h-auto" />
-      
-      <h1 class="text-3xl md:text-5xl font-bold mb-4 text-white">
-        7th - International Conference on Intelligent Systems and Machine Learning (Hybrid Mode)
-      </h1>
-      <p class="text-xl md:text-2xl mb-2 text-white">10-11 September, 2027</p>
-      <p class="text-xl md:text-2xl mb-6 text-white">Pranveer Singh Institute of Technology (PSIT), Kanpur, India</p>
-
-      <!-- CTA Buttons (COMMENTED OUT as requested) -->
-      <!--
-      <div class="space-x-4">
-        <a href="https://cmt3.research.microsoft.com/ICISML2026/" target="_blank" rel="noopener" class="inline-block bg-green-600 hover:bg-green-700 text-white font-semibold py-2 px-4 rounded-md">
-          Submit Your Paper Using CMT
-        </a>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__bg" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/University_Auditorium%2C_University_of_Florida.jpg/1920px-University_Auditorium%2C_University_of_Florida.jpg');" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__inner">
+          <h1>1st International Conference on Intelligent Systems and Advanced Machine Learning</h1>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="call-for-papers.html">Call for Papers <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            <a class="btn btn--ghost" href="#dates">Important Dates</a>
+            <!-- CMT submission button (hidden until the ICISAML 2027 CMT site is live)
+            <a class="btn btn--ghost" href="https://cmt3.research.microsoft.com/ICISML2026/" target="_blank" rel="noopener">Submit Your Paper Using CMT</a>
+            -->
+          </div>
+        </div>
       </div>
-      -->
-    </div>
-  </section>
+    </section>
 
+    <!-- Key facts -->
+    <section class="facts" aria-label="Key facts">
+      <div class="container">
+        <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M3 10h18"/><rect x="3" y="4" width="18" height="18" rx="2"/></svg><div><small>Dates</small><span>10–11 September 2027</span></div></div>
+        <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><small>Venue</small><span>University of Florida, Gainesville, USA</span></div></div>
+        <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><div><small>Format</small><span>Hybrid: in person and online</span></div></div>
+      </div>
+    </section>
 
-  <!-- About the Conference -->
-  <section class="py-12 bg-white">
-    <div class="container mx-auto px-4">
-      <h2 class="text-3xl font-bold mb-6 text-blue-900 text-center">About the Conference</h2>
-      <p class="text-gray-700 max-w-4xl mx-auto text-justify leading-relaxed">
-        <strong>International Conference on Intelligent Systems and Machine Learning (Hybrid Mode)</strong> is a premier international forum that brings together researchers, academicians, industry experts, practitioners, and students to share the latest advancements in Artificial Intelligence (AI), Intelligent Systems, Machine Learning, Deep Learning, Data Science, and emerging computing technologies. The conference promotes interdisciplinary research, innovation, and collaboration between academia and industry to address real-world challenges. Conducted in <strong>Hybrid Mode</strong>, it enables global participation through both physical and virtual presentations. The event features keynote lectures, technical paper presentations, tutorials, workshops, panel discussions, and networking opportunities. It provides an excellent platform for exchanging ideas, fostering collaborations, and showcasing cutting-edge research that drives innovation in intelligent computing and machine learning.
-      </p>
-      <p class="text-gray-800 max-w-4xl mx-auto text-center leading-relaxed mt-6 font-semibold">
-        Accepted papers will be submitted for inclusion into IEEE Xplore subject to meeting IEEE Xplore’s scope and quality requirements.
-      </p>
-    </div>
-  </section>
+    <!-- About the conference -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="narrow" style="margin:0">
+            <div class="section-head" style="margin-bottom:1.5rem">
+              <h2>About the Conference</h2>
+            </div>
+            <p><strong>International Conference on Intelligent Systems and Advanced Machine Learning (Hybrid Mode)</strong> is a premier international forum that brings together researchers, academicians, industry experts, practitioners, and students to share the latest advancements in Artificial Intelligence (AI), Intelligent Systems, Machine Learning, Deep Learning, Data Science, and emerging computing technologies.</p>
+            <p>The conference promotes interdisciplinary research, innovation, and collaboration between academia and industry to address real-world challenges. Conducted in <strong>Hybrid Mode</strong>, it enables global participation through both physical and virtual presentations. The event features keynote lectures, technical paper presentations, tutorials, workshops, panel discussions, and networking opportunities. It provides an excellent platform for exchanging ideas, fostering collaborations, and showcasing cutting-edge research that drives innovation in intelligent computing and machine learning.</p>
+        </div>
+      </div>
+    </section>
 
-<!-- SPONSORSHIP SECTION (COMMENTED OUT FOR FUTURE USE) -->
-<!--
-<section class="py-12 bg-white">
-  <div class="container mx-auto px-4">
-    <h2 class="text-3xl font-bold mb-10 text-blue-900 text-center">
-      Sponsors
-    </h2>
-    <div class="flex flex-wrap justify-center items-center gap-12">
-      
-      <a href="https://anrfonline.in/" target="_blank" rel="noopener">
-        <img src="./assets/img/anrf.jpeg" alt="ANRF Sponsor Logo" class="h-28 md:h-32 object-contain">
-      </a>
+    <!-- Important dates -->
+    <section class="section section--alt" id="dates">
+      <div class="container narrow">
+        <div class="section-head section-head--center">
+          <h2>Important Dates</h2>
+        </div>
+        <ol class="timeline">
+          <li><span class="timeline__step">01</span><span class="timeline__event">Due Date of Paper Submission</span><span class="timeline__date">15 June 2027</span></li>
+          <li><span class="timeline__step">02</span><span class="timeline__event">Notification</span><span class="timeline__date">1 August 2027</span></li>
+          <li><span class="timeline__step">03</span><span class="timeline__event">Last Date of Registration</span><span class="timeline__date">10 August 2027</span></li>
+          <li><span class="timeline__step">04</span><span class="timeline__event">Camera Ready Paper Submission</span><span class="timeline__date">15 August 2027</span></li>
+          <li><span class="timeline__step">05</span><span class="timeline__event">Pre Conference Tutorial</span><span class="timeline__date">8 September 2027</span></li>
+          <li class="is-key"><span class="timeline__step">06</span><span class="timeline__event">Conference Date</span><span class="timeline__date">10–11 September 2027</span></li>
+        </ol>
+      </div>
+    </section>
 
-      <a href="https://www.skylark-infobase.com/" target="_blank" rel="noopener">
-        <img src="./assets/img/skylark.jpg" alt="Skylark Sponsor Logo" class="h-28 md:h-32 object-contain">
-      </a>
+    <!-- SPONSORS (hidden for future use)
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section-head section-head--center"><h2>Sponsors</h2></div>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:3rem">
+          <a href="https://anrfonline.in/" target="_blank" rel="noopener"><img src="assets/img/anrf.jpeg" alt="ANRF" style="height:110px;object-fit:contain"></a>
+          <a href="https://www.skylark-infobase.com/" target="_blank" rel="noopener"><img src="assets/img/skylark.jpg" alt="Skylark" style="height:110px;object-fit:contain"></a>
+          <a href="https://www.okcl.org/" target="_blank" rel="noopener"><img src="assets/img/okcl.png" alt="OKCL" style="height:110px;object-fit:contain"></a>
+        </div>
+      </div>
+    </section>
+    -->
 
-      <a href="https://www.okcl.org/" target="_blank" rel="noopener">
-        <img src="./assets/img/okcl.png" alt="OKCL Sponsor Logo" class="h-28 md:h-32 object-contain">
-      </a>
+    <!-- Venue: University of Florida -->
+    <section class="section section--dark">
+      <div class="container">
+        <div class="split">
+          <div>
+            <div class="swiper campus-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/University_Auditorium%2C_University_of_Florida.jpg/1280px-University_Auditorium%2C_University_of_Florida.jpg" alt="University Auditorium, University of Florida" loading="lazy" /></div>
+                <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Gville_UF_Library_East01.jpg/1280px-Gville_UF_Library_East01.jpg" alt="Smathers Library East, University of Florida" loading="lazy" /></div>
+                <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/University_of_Florida_Marston_Science_Library.jpg/1280px-University_of_Florida_Marston_Science_Library.jpg" alt="Marston Science Library, University of Florida" loading="lazy" /></div>
+                <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/UF_Reitz_Amphitheater.jpg/1280px-UF_Reitz_Amphitheater.jpg" alt="Reitz Union amphitheater, University of Florida" loading="lazy" /></div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+          <div>
+            <h2 style="font-size:clamp(1.7rem,3vw,2.3rem);margin-top:.35rem">University of Florida</h2>
+            <p>The University of Florida (UF) in Gainesville is the state’s oldest university, tracing its beginnings to 1853. Its 2,000-acre main campus is home to 16 colleges and more than 150 research centers and institutes, with law, medicine, agriculture and veterinary medicine all on one campus.</p>
+            <p>UF is a member of the Association of American Universities and one of the largest public universities in the United States, with more than 60,000 students.</p>
+            <p><a href="https://www.ufl.edu/" target="_blank" rel="noopener" style="color:#fff">ufl.edu</a></p>
+            <div class="stats" style="margin-top:1.75rem">
+              <div class="stat"><span class="stat__num">1853</span><span class="stat__label">Founded</span></div>
+              <div class="stat"><span class="stat__num">2,000</span><span class="stat__label">Acre campus</span></div>
+              <div class="stat"><span class="stat__num">16</span><span class="stat__label">Colleges</span></div>
+              <div class="stat"><span class="stat__num">60k+</span><span class="stat__label">Students</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    </div>
-  </div>
-</section>
--->
+    <!-- Explore Gainesville -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <h2>Explore Gainesville</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="place"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Florida_Museum_of_Natural_History_2.jpg/960px-Florida_Museum_of_Natural_History_2.jpg" alt="Florida Museum of Natural History" loading="lazy" /><div class="place__label"><strong>Florida Museum of Natural History</strong></div></div>
+          <div class="place"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Paynes_Prairie_State_Preserve_from_OT_center.jpg/960px-Paynes_Prairie_State_Preserve_from_OT_center.jpg" alt="Paynes Prairie Preserve State Park" loading="lazy" /><div class="place__label"><strong>Paynes Prairie Preserve</strong></div></div>
+          <div class="place"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Lake_Alice_at_sunset.jpg/960px-Lake_Alice_at_sunset.jpg" alt="Lake Alice at sunset" loading="lazy" /><div class="place__label"><strong>Lake Alice</strong></div></div>
+        </div>
+      </div>
+    </section>
 
-  
-
-
-  <!-- Our Partners / Swiper -->
-  <section class="py-12 bg-gray-100">
-    <div class="container mx-auto px-4">
-      <h2 class="text-3xl font-bold mb-10 text-blue-900 text-center">Previous ICISML Conferences</h2>
-
-      <div class="swiper mySwiper">
+    <!-- Previous conferences -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <h2>Previous ICISML Conferences</h2>
+        </div>
+      </div>
+      <div class="swiper past-swiper">
         <div class="swiper-wrapper">
-          <div class="swiper-slide flex items-center justify-center">
-            <div class="w-[720px] h-[360px] bg-white shadow-lg rounded-lg overflow-hidden">
-              <img src="assets/img/2026-conf.jpg" alt="ICISML " class="w-full h-full object-cover" />
-            </div>
-          </div>
-          <div class="swiper-slide flex items-center justify-center">
-            <div class="w-[720px] h-[360px] bg-white shadow-lg rounded-lg overflow-hidden">
-              <img src="https://i.ibb.co/gLrwHGdV/cf007443-0548-4db0-bb4e-6a716945685f.jpg" alt="ICISML 1" class="w-full h-full object-cover" />
-            </div>
-          </div>
-          <div class="swiper-slide flex items-center justify-center">
-            <div class="w-[720px] h-[360px] bg-white shadow-lg rounded-lg overflow-hidden">
-              <img src="https://i.ibb.co/jXKH7NH/b9b2b1c2-3f45-4990-a07f-74476ff2bd87.jpg" alt="ICISML 2" class="w-full h-full object-cover" />
-            </div>
-          </div>
-          <div class="swiper-slide flex items-center justify-center">
-            <div class="w-[720px] h-[360px] bg-white shadow-lg rounded-lg overflow-hidden">
-              <img src="https://i.ibb.co/Mk2TZt9f/706fa8a3-625c-485d-931e-2d5c330aa724.jpg" alt="ICISML 3" class="w-full h-full object-cover" />
-            </div>
-          </div>
-          <div class="swiper-slide flex items-center justify-center">
-            <div class="w-[720px] h-[360px] bg-white shadow-lg rounded-lg overflow-hidden">
-              <img src="https://i.ibb.co/kVVdNw9Y/6230c7eb-edc7-4448-91e7-784c55458b9b.jpg" alt="ICISML 4" class="w-full h-full object-cover" />
-            </div>
-          </div>
-          <div class="swiper-slide flex items-center justify-center">
-            <div class="w-[720px] h-[360px] bg-white shadow-lg rounded-lg overflow-hidden">
-              <img src="https://i.ibb.co/FLHzjDSF/60fe3a5c-65b2-4ad0-ac82-a67301bed48a.jpg" alt="ICISML 5" class="w-full h-full object-cover" />
-            </div>
-          </div>
-          <div class="swiper-slide flex items-center justify-center">
-            <div class="w-[720px] h-[360px] bg-white shadow-lg rounded-lg overflow-hidden">
-              <img src="https://i.ibb.co/8nX7Gmvh/a45479cb-2359-470d-93c2-92575b07d3ec.jpg" alt="ICISML 6" class="w-full h-full object-cover" />
-            </div>
-          </div>
+          <div class="swiper-slide"><img src="assets/img/web/2026-conf.jpg" alt="ICISML 2026" loading="lazy" /></div>
+          <div class="swiper-slide"><img src="https://i.ibb.co/gLrwHGdV/cf007443-0548-4db0-bb4e-6a716945685f.jpg" alt="ICISML 1" loading="lazy" /></div>
+          <div class="swiper-slide"><img src="https://i.ibb.co/jXKH7NH/b9b2b1c2-3f45-4990-a07f-74476ff2bd87.jpg" alt="ICISML 2" loading="lazy" /></div>
+          <div class="swiper-slide"><img src="https://i.ibb.co/Mk2TZt9f/706fa8a3-625c-485d-931e-2d5c330aa724.jpg" alt="ICISML 3" loading="lazy" /></div>
+          <div class="swiper-slide"><img src="https://i.ibb.co/kVVdNw9Y/6230c7eb-edc7-4448-91e7-784c55458b9b.jpg" alt="ICISML 4" loading="lazy" /></div>
+          <div class="swiper-slide"><img src="https://i.ibb.co/FLHzjDSF/60fe3a5c-65b2-4ad0-ac82-a67301bed48a.jpg" alt="ICISML 5" loading="lazy" /></div>
+          <div class="swiper-slide"><img src="https://i.ibb.co/8nX7Gmvh/a45479cb-2359-470d-93c2-92575b07d3ec.jpg" alt="ICISML 6" loading="lazy" /></div>
         </div>
-
-        <div class="swiper-pagination mt-6"></div>
+        <div class="swiper-pagination"></div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- OUR SESSION CHAIRS SECTION (COMMENTED OUT FOR FUTURE USE) -->
-<!--
-<section class="py-16 bg-gradient-to-r from-purple-600 to-pink-500">
-  <div class="container mx-auto px-4 text-center">
-    
-    <h2 class="text-4xl font-bold text-white mb-10">
-      Our Session Chairs
-    </h2>
-
-    <div class="flex justify-center">
-      <div class="bg-white rounded-2xl shadow-2xl overflow-hidden max-w-6xl w-full">
-        
-        <img 
-          src="./assets/img/session-chairs.jpeg" 
-          alt="ICISML 2026 Session Chairs" 
-          class="w-full h-auto object-contain"
-        />
-
+    <!-- SESSION CHAIRS (hidden for future use)
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--center"><h2>Our Session Chairs</h2></div>
+        <div class="media-frame"><img src="assets/img/session-chairs.jpeg" alt="ICISML 2026 Session Chairs" style="height:auto;object-fit:contain"></div>
       </div>
-    </div>
+    </section>
+    -->
 
-  </div>
-</section>
--->
-
-  <!-- Important Dates Section -->
-<section class="py-8 bg-white">
-  <div class="container mx-auto px-4">
-    <h2 class="text-2xl font-bold mb-6 text-blue-900">Important Dates</h2>
-    <div class="overflow-x-auto">
-      <table class="table-auto w-full text-left bg-white shadow-lg rounded-lg">
-        <thead>
-          <tr class="bg-blue-50 border-b border-gray-200">
-            <th class="px-4 py-2 font-semibold text-gray-700">Event</th>
-            <th class="px-4 py-2 font-semibold text-gray-700">Date</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="border-b border-gray-200">
-            <td class="px-4 py-2">Due Date of Paper Submission</td>
-            <td class="px-4 py-2">15 June, 2027</td>
-          </tr>
-          <tr class="border-b border-gray-200 bg-gray-50">
-            <td class="px-4 py-2">Notification</td>
-            <td class="px-4 py-2">1 August, 2027</td>
-          </tr>
-          <tr class="border-b border-gray-200">
-            <td class="px-4 py-2">Last Date of Registration</td>
-            <td class="px-4 py-2">10 August, 2027</td>
-          </tr>
-          <tr class="border-b bg-gray-200">
-            <td class="px-4 py-2">Camera Ready Paper Submission</td>
-            <td class="px-4 py-2">15 August, 2027</td>
-          </tr>
-          <tr class="border-b border-gray-200 bg-gray-50">
-            <td class="px-4 py-2">Pre Conference Tutorial</td>
-            <td class="px-4 py-2">8 September, 2027</td>
-          </tr>
-          <tr>
-            <td class="px-4 py-2">Conference Date</td>
-            <td class="px-4 py-2">10-11 September, 2027</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-    <!-- FINAL TECHNICAL PROGRAMME SCHEDULE SECTION (COMMENTED OUT FOR FUTURE USE) -->
-  <!--
-  <section class="py-12 bg-gray-100">
-    <div class="container mx-auto px-4">
-      
-      <h2 class="text-3xl font-bold mb-6 text-blue-900 text-center">
-        Final Technical Programme Schedule
-      </h2>
-
-      <p class="text-center text-gray-700 mb-6">
-        The detailed session-wise technical program schedule for ICISML-2026 
-        (24–25 February 2026) is available below.
-      </p>
-
-      <div class="w-full h-[800px] shadow-lg rounded-lg overflow-hidden border">
-        <iframe 
-          src="./assets/docs/final-technical-program-2026.pdf" 
-          width="100%" 
-          height="100%" 
-          class="w-full h-full"
-        >
-        </iframe>
+    <!-- FINAL TECHNICAL PROGRAMME SCHEDULE (hidden for future use)
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <h2>Final Technical Programme Schedule</h2>
+          <p>The detailed session-wise technical program schedule for ICISML-2026 (24–25 February 2026) is available below.</p>
+        </div>
+        <div class="media-frame" style="height:800px"><iframe src="assets/docs/final-technical-program-2026.pdf" title="Technical programme schedule" style="width:100%;height:100%;border:0"></iframe></div>
+        <p style="text-align:center;margin-top:1.5rem"><a class="btn btn--dark" href="assets/docs/final-technical-program-2026.pdf" download>Download Full Schedule (PDF)</a></p>
       </div>
+    </section>
+    -->
 
-      <div class="text-center mt-6">
-        <a href="./assets/docs/final-technical-program-2026.pdf" 
-           download
-           class="inline-block bg-blue-800 hover:bg-blue-900 text-white font-semibold py-2 px-6 rounded-lg shadow-md transition">
-          Download Full Schedule (PDF)
-        </a>
+    <section class="section--tight">
+      <div class="container">
+        <p class="cmt-note">The <a href="https://cmt3.research.microsoft.com/" target="_blank" rel="noopener">Microsoft CMT</a> service will be used for managing the peer-review process for this conference.</p>
+        <p class="credits" style="text-align:center">Photos via Wikimedia Commons:
+          <a href="https://commons.wikimedia.org/wiki/File:University_Auditorium,_University_of_Florida.jpg" target="_blank" rel="noopener">University Auditorium</a> (Ufgatorman, public domain) ·
+          <a href="https://commons.wikimedia.org/wiki/File:Gville_UF_Library_East01.jpg" target="_blank" rel="noopener">Smathers Library</a> (Ebyabe, CC BY-SA 3.0) ·
+          <a href="https://commons.wikimedia.org/wiki/File:University_of_Florida_Marston_Science_Library.jpg" target="_blank" rel="noopener">Marston Science Library</a> (Alexander Abair, CC BY 4.0) ·
+          <a href="https://commons.wikimedia.org/wiki/File:UF_Reitz_Amphitheater.jpg" target="_blank" rel="noopener">Reitz Amphitheater</a> (William M, CC BY-SA 3.0) ·
+          <a href="https://commons.wikimedia.org/wiki/File:Florida_Museum_of_Natural_History_2.jpg" target="_blank" rel="noopener">Florida Museum</a> (Todd Van Hoosear, CC BY-SA 2.0) ·
+          <a href="https://commons.wikimedia.org/wiki/File:Paynes_Prairie_State_Preserve_from_OT_center.jpg" target="_blank" rel="noopener">Paynes Prairie</a> (Michael Rivera, CC BY-SA 4.0) ·
+          <a href="https://commons.wikimedia.org/wiki/File:Lake_Alice_at_sunset.jpg" target="_blank" rel="noopener">Lake Alice</a> (Alexander Abair, CC BY 4.0)
+        </p>
       </div>
+    </section>
+  </main>
 
-    </div>
-  </section>
-  -->
-  <!-- About PSIT Kanpur -->
-  <section class="py-8 bg-gray-50">
-    <div class="container mx-auto px-4">
-      <!-- SCROLLING IMAGE CAROUSEL - Placeholder for carousel images -->
-      <div class="mb-8 bg-white rounded-lg shadow-lg overflow-hidden">
-        <div class="w-full h-64 bg-gray-300 flex items-center justify-center">
-          <img src="assets/img/psit-carousel-1.jpg" alt= "PSIT Kanpur Campus" class="w-full h-full object-cover">
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+        <img src="assets/img/icisaml-logo.png" srcset="assets/img/icisaml-logo@2x.png 2x" alt="ICISAML" width="175" height="40" class="brand__logo" />
+      </a>
+          <p style="margin-top:1rem">1st International Conference on Intelligent Systems and Advanced Machine Learning (Hybrid Mode).</p>
+        </div>
+        <div>
+          <h4>Conference</h4>
+          <ul>
+            <li><a href="call-for-papers.html">Call for Papers</a></li>
+            <li><a href="authors.html">Author Guidelines</a></li>
+            <li><a href="publication.html">Publication</a></li>
+            <li><a href="registration.html">Registration</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>People</h4>
+          <ul>
+            <li><a href="speakers.html">Keynote Speakers</a></li>
+            <li><a href="committee.html">Committee</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Venue</h4>
+          <p>University of Florida<br />Gainesville, FL 32611, USA</p>
+          <p><a href="mailto:icisml2027@psit.ac.in">icisml2027@psit.ac.in</a></p>
         </div>
       </div>
-
-      <div class="flex flex-col md:flex-row items-center">
-        <div class="md:w-1/2 mb-4 md:mb-0">
-          <div class="swiper campusSwiper rounded-lg shadow-lg overflow-hidden">
-            <div class="swiper-wrapper">
-              <div class="swiper-slide">
-                <img src="assets/img/DJI_0669.jpg" alt="PSIT Kanpur campus aerial view" class="w-full h-64 md:h-80 object-cover">
-              </div>
-              <div class="swiper-slide">
-                <img src="assets/img/IMGL2942.jpg" alt="PSIT Kanpur campus auditorium view" class="w-full h-64 md:h-80 object-cover">
-              </div>
-              <div class="swiper-slide">
-                <img src="assets/img/DJI_0796-a.jpg" alt="PSIT Kanpur campus view 2" class="w-full h-64 md:h-80 object-cover">
-              </div>
-              <div class="swiper-slide">
-                <img src="assets/img/IMGL3011.jpg" alt="PSIT Kanpur campus auditorium view 2" class="w-full h-64 md:h-80 object-cover">
-              </div>
-              <div class="swiper-slide">
-                <img src="assets/img/DJI_0796-b.jpg" alt="PSIT Kanpur campus view 3" class="w-full h-64 md:h-80 object-cover">
-              </div>
-              <div class="swiper-slide">
-                <img src="assets/img/DJI_0868.jpg" alt="PSIT Kanpur campus view 4" class="w-full h-64 md:h-80 object-cover">
-              </div>
-              <div class="swiper-slide">
-                <img src="assets/img/IMGL0781.jpg" alt="PSIT Kanpur campus view 5" class="w-full h-64 md:h-80 object-cover">
-              </div>
-            </div>
-            <div class="campus-swiper-pagination py-3"></div>
-          </div>
-        </div>
-        <div class="md:w-1/2 md:pl-8">
-          <h2 class="text-2xl font-bold mb-4 text-blue-900">About Pranveer Singh Institute of Technology (PSIT)</h2>
-          <p class="mb-4 text-gray-700 text-justify">
-            Pranveer Singh Institute of Technology (PSIT), Kanpur, established in 2004, is a premier institution known for academic excellence and innovation. With NAAC A+ and NBA accreditations, PSIT offers programs in Engineering, Business Management, and Computer Applications, blending rigorous academics with hands-on learning. The 140-acre campus is equipped with sustainable infrastructure including solar power, advanced labs, digital libraries, and eco-friendly systems. A distinguished faculty of 192 PhD scholars drives impactful research, patents, and government projects. PSIT fosters entrepreneurship through incubation programs and has nurtured 50+ startups. With 100% placement records, 300+ annual recruitment drives, and alumni across the globe, PSIT stands as a hub of intellectual empowerment and ethical leadership.
-          </p>
-        </div>
+      <div class="footer-bottom">
+        <span>&copy; 2027 ICISAML. All Rights Reserved.</span>
+        <span>10–11 September 2027 · University of Florida, Gainesville, USA</span>
       </div>
-    </div>
-  </section>
-
-  <section class="py-6 bg-gray-100">
-    <div class="container mx-auto px-4 text-sm text-gray-700 text-center max-w-3xl">
-      <p>
-        The <a href="https://cmt3.research.microsoft.com/" target="_blank" rel="noopener" class="text-blue-600 underline hover:text-blue-800">Microsoft CMT</a> service was used for managing the peer-review process for this conference.
-      </p>
-    </div>
-  </section>
-
-  <!-- Gallery Section - Explore Kanpur -->
-  <section class="gallery-section py-16 bg-white-100">
-    <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-3xl font-extrabold text-blue-900 text-center mb-12">Explore Kanpur</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <!-- JK Temple Kanpur -->
-        <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden gallery-item">
-          <img src="assets/img/kanpur-jk-temple.jpg" alt="JK Temple, Kanpur" class="w-full h-52 object-cover">
-          <div class="p-4 text-center font-medium text-gray-800">JK Temple</div>
-        </div>
-        
-        <!-- Allen Forest Zoo -->
-        <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden gallery-item">
-          <img src="assets/img/kanpur-allen-zoo.jpg" alt="Allen Forest Zoo, Kanpur" class="w-full h-52 object-cover">
-          <div class="p-4 text-center font-medium text-gray-800">Allen Forest Zoo</div>
-        </div>
-        
-        <!-- Kanpur Memorial Church -->
-        <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden gallery-item">
-          <img src="assets/img/kanpur-memorial-church.jpg" alt="Kanpur Memorial Church" class="w-full h-52 object-cover">
-          <div class="p-4 text-center font-medium text-gray-800">Kanpur Memorial Church</div>
-        </div>
-      </div>
-      
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-blue-800 text-white py-4 w-full bottom-0">
-    <div class="container mx-auto px-4 text-center">
-      <p>&copy; <span id="currentYear"></span> ICISML. All Rights Reserved.</p>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script>
-    // footer year
-    document.getElementById('currentYear').textContent = new Date().getFullYear() + 1;
-
-    // mobile menu toggle
-    const mobileToggle = document.querySelector('button[aria-controls="mobile-menu"]');
-    if (mobileToggle) {
-      mobileToggle.addEventListener('click', () => {
-        const menu = document.getElementById('mobile-menu');
-        if (!menu) return;
-        menu.classList.toggle('hidden');
-        const expanded = mobileToggle.getAttribute('aria-expanded') === 'true';
-        mobileToggle.setAttribute('aria-expanded', String(!expanded));
-      });
-    }
-  </script>
-
+  <script src="js/site.js?v=202612151117"></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script>
-    new Swiper(".mySwiper", {
-      slidesPerView: 1,
-      spaceBetween: 20,
-      loop: true,
-      loopAdditionalSlides: 1,
-      autoplay: {
-        delay: 2500,
-        disableOnInteraction: false,
-      },
-      breakpoints: {
-        640: {
-          slidesPerView: 1,
-        }
-      },
-      pagination: {
-        el: ".swiper-pagination",
-        clickable: true,
-      },
+    new Swiper('.past-swiper', {
+      slidesPerView: 'auto', centeredSlides: true, spaceBetween: 24, loop: true,
+      autoplay: { delay: 3200, disableOnInteraction: false },
+      pagination: { el: '.past-swiper .swiper-pagination', clickable: true }
     });
-
-    new Swiper(".campusSwiper", {
-      slidesPerView: 1,
-      spaceBetween: 16,
-      loop: true,
-      autoplay: {
-        delay: 2200,
-        disableOnInteraction: false,
-      },
-      pagination: {
-        el: ".campus-swiper-pagination",
-        clickable: true,
-      },
-    });
-
-    new Swiper(".topCampusSwiper", {
-      slidesPerView: 1,
-      spaceBetween: 16,
-      loop: true,
-      autoplay: {
-        delay: 2400,
-        disableOnInteraction: false,
-      },
-      pagination: {
-        el: ".top-campus-swiper-pagination",
-        clickable: true,
-      },
+    new Swiper('.campus-swiper', {
+      slidesPerView: 1, loop: true, effect: 'fade', fadeEffect: { crossFade: true },
+      autoplay: { delay: 2800, disableOnInteraction: false },
+      pagination: { el: '.campus-swiper .swiper-pagination', clickable: true }
     });
   </script>
 </body>
