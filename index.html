@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-  <link rel="stylesheet" href="css/site.css?v=202612151117" />
+  <link rel="stylesheet" href="css/site.css?v=202612151227" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -179,48 +179,8 @@
       </div>
     </section>
 
-    <!-- Previous conferences -->
-    <section class="section section--alt">
-      <div class="container">
-        <div class="section-head section-head--center">
-          <h2>Previous ICISML Conferences</h2>
-        </div>
-      </div>
-      <div class="swiper past-swiper">
-        <div class="swiper-wrapper">
-          <div class="swiper-slide"><img src="assets/img/web/2026-conf.jpg" alt="ICISML 2026" loading="lazy" /></div>
-          <div class="swiper-slide"><img src="https://i.ibb.co/gLrwHGdV/cf007443-0548-4db0-bb4e-6a716945685f.jpg" alt="ICISML 1" loading="lazy" /></div>
-          <div class="swiper-slide"><img src="https://i.ibb.co/jXKH7NH/b9b2b1c2-3f45-4990-a07f-74476ff2bd87.jpg" alt="ICISML 2" loading="lazy" /></div>
-          <div class="swiper-slide"><img src="https://i.ibb.co/Mk2TZt9f/706fa8a3-625c-485d-931e-2d5c330aa724.jpg" alt="ICISML 3" loading="lazy" /></div>
-          <div class="swiper-slide"><img src="https://i.ibb.co/kVVdNw9Y/6230c7eb-edc7-4448-91e7-784c55458b9b.jpg" alt="ICISML 4" loading="lazy" /></div>
-          <div class="swiper-slide"><img src="https://i.ibb.co/FLHzjDSF/60fe3a5c-65b2-4ad0-ac82-a67301bed48a.jpg" alt="ICISML 5" loading="lazy" /></div>
-          <div class="swiper-slide"><img src="https://i.ibb.co/8nX7Gmvh/a45479cb-2359-470d-93c2-92575b07d3ec.jpg" alt="ICISML 6" loading="lazy" /></div>
-        </div>
-        <div class="swiper-pagination"></div>
-      </div>
-    </section>
 
-    <!-- SESSION CHAIRS (hidden for future use)
-    <section class="section">
-      <div class="container">
-        <div class="section-head section-head--center"><h2>Our Session Chairs</h2></div>
-        <div class="media-frame"><img src="assets/img/session-chairs.jpeg" alt="ICISML 2026 Session Chairs" style="height:auto;object-fit:contain"></div>
-      </div>
-    </section>
-    -->
 
-    <!-- FINAL TECHNICAL PROGRAMME SCHEDULE (hidden for future use)
-    <section class="section">
-      <div class="container">
-        <div class="section-head section-head--center">
-          <h2>Final Technical Programme Schedule</h2>
-          <p>The detailed session-wise technical program schedule for ICISML-2026 (24–25 February 2026) is available below.</p>
-        </div>
-        <div class="media-frame" style="height:800px"><iframe src="assets/docs/final-technical-program-2026.pdf" title="Technical programme schedule" style="width:100%;height:100%;border:0"></iframe></div>
-        <p style="text-align:center;margin-top:1.5rem"><a class="btn btn--dark" href="assets/docs/final-technical-program-2026.pdf" download>Download Full Schedule (PDF)</a></p>
-      </div>
-    </section>
-    -->
 
     <section class="section--tight">
       <div class="container">
@@ -267,7 +227,6 @@
         <div>
           <h4>Venue</h4>
           <p>University of Florida<br />Gainesville, FL 32611, USA</p>
-          <p><a href="mailto:icisml2027@psit.ac.in">icisml2027@psit.ac.in</a></p>
         </div>
       </div>
       <div class="footer-bottom">
@@ -277,14 +236,9 @@
     </div>
   </footer>
 
-  <script src="js/site.js?v=202612151117"></script>
+  <script src="js/site.js?v=202612151227"></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script>
-    new Swiper('.past-swiper', {
-      slidesPerView: 'auto', centeredSlides: true, spaceBetween: 24, loop: true,
-      autoplay: { delay: 3200, disableOnInteraction: false },
-      pagination: { el: '.past-swiper .swiper-pagination', clickable: true }
-    });
     new Swiper('.campus-swiper', {
       slidesPerView: 1, loop: true, effect: 'fade', fadeEffect: { crossFade: true },
       autoplay: { delay: 2800, disableOnInteraction: false },

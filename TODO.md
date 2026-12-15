@@ -2,9 +2,9 @@
 
 - [ ] Point the CMT buttons at the ICISAML 2027 site and un-comment them
       (index.html, call-for-papers.html, authors.html)
-- [ ] Replace the conference contact email and phone numbers (still the PSIT
-      ones: icisml2027@psit.ac.in, 9437229391, 9437322121) — contact.html and
-      the footer of every page, including the contact form's formsubmit address
+- [ ] Add a conference contact email: put it on contact.html and in the footer, and
+      switch the hidden contact form back on with that address
+- [ ] Add conference contact details (email, phone) to contact.html when available
 - [ ] Confirm keynote speakers and add talk titles (speakers.html). Speaker photos
       load from each speaker's university page; get permission and save copies locally
 - [ ] Confirm committee role assignments for the newly added members
