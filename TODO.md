@@ -4,7 +4,7 @@
       (index.html, call-for-papers.html, authors.html)
 - [ ] Add a conference contact email: put it on contact.html and in the footer, and
       switch the hidden contact form back on with that address
-- [ ] Confirm the phone numbers on contact.html (9437229391, 9437322121)
+- [ ] Add conference contact details (email, phone) to contact.html when available
 - [ ] Confirm keynote speakers and add talk titles (speakers.html). Speaker photos
       load from each speaker's university page; get permission and save copies locally
 - [ ] Confirm committee role assignments for the newly added members
