@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" />
-  <link rel="stylesheet" href="css/site.css?v=202612151117" />
+  <link rel="stylesheet" href="css/site.css?v=202612151220" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -74,25 +74,6 @@
     <section class="section">
       <div class="container">
         <div class="grid grid-2" style="gap:2rem;align-items:stretch">
-          <div class="card" style="padding:2.25rem">
-            <h2 style="font-size:1.6rem">Send a message</h2>
-            <form action="https://formsubmit.co/icisml2027@psit.ac.in" method="POST">
-              <div class="field">
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" autocomplete="name" required />
-              </div>
-              <div class="field">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" autocomplete="email" required />
-              </div>
-              <div class="field">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" required></textarea>
-              </div>
-              <button type="submit" class="btn btn--primary">Send Message <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
-            </form>
-          </div>
-
           <div class="card" style="padding:2.25rem;background:var(--surface-2)">
             <h2 style="font-size:1.6rem">Address</h2>
             <ul class="contact-list" style="margin-top:1.5rem">
@@ -105,26 +86,11 @@
                 <div><small>Phone Number</small><a href="tel:9437229391">9437229391</a> · <a href="tel:9437322121">9437322121</a></div>
               </li>
               <li>
-                <span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
-                <div><small>Email</small><a href="mailto:icisml2027@psit.ac.in">icisml2027@psit.ac.in</a></div>
-              </li>
-              <li>
                 <span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></span>
                 <div><small>Website</small><a href="https://www.ufl.edu/" target="_blank" rel="noopener">https://www.ufl.edu/</a></div>
               </li>
             </ul>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--alt">
-      <div class="container">
-        <div class="section-head">
-          <h2>Find Us</h2>
-        </div>
-        <div class="grid grid-2" style="gap:2rem;align-items:stretch">
-          <div class="media-frame"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Gville_UF_Library_East01.jpg/1280px-Gville_UF_Library_East01.jpg" alt="Smathers Library, University of Florida" loading="lazy" style="height:100%;min-height:320px" /></div>
           <iframe
             class="map"
             loading="lazy"
@@ -134,7 +100,20 @@
             allowfullscreen=""
             referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
-        <p class="credits">Photo: <a href="https://commons.wikimedia.org/wiki/File:Gville_UF_Library_East01.jpg" target="_blank" rel="noopener">Smathers Library</a> by Ebyabe, CC BY-SA 3.0, via Wikimedia Commons.</p>
+
+        <!-- CONTACT FORM (hidden until there is a conference email address).
+             To switch on: put the new address in the form action and in an Email row above,
+             then move this block back inside the grid.
+        <div class="card" style="padding:2.25rem">
+          <h2 style="font-size:1.6rem">Send a message</h2>
+          <form action="https://formsubmit.co/NEW-EMAIL-ADDRESS" method="POST">
+            <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required /></div>
+            <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required /></div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+            <button type="submit" class="btn btn--primary">Send Message</button>
+          </form>
+        </div>
+        -->
       </div>
     </section>
   </main>
@@ -168,7 +147,6 @@
         <div>
           <h4>Venue</h4>
           <p>University of Florida<br />Gainesville, FL 32611, USA</p>
-          <p><a href="mailto:icisml2027@psit.ac.in">icisml2027@psit.ac.in</a></p>
         </div>
       </div>
       <div class="footer-bottom">
@@ -178,6 +156,6 @@
     </div>
   </footer>
 
-  <script src="js/site.js?v=202612151117"></script>
+  <script src="js/site.js?v=202612151220"></script>
 </body>
 </html>
