@@ -1,181 +1,161 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>ICISML 2027 - Publication | PSIT Kanpur</title>
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICISAML 2027 – Publication | University of Florida</title>
+  <meta name="description" content="Publication information for ICISAML 2027." />
+  <meta name="theme-color" content="#1c1240" />
+  <meta property="og:title" content="ICISAML 2027 – Publication | University of Florida" />
+  <meta property="og:description" content="Publication information for ICISAML 2027." />
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/University_Auditorium%2C_University_of_Florida.jpg/1280px-University_Auditorium%2C_University_of_Florida.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e23ad6'/%3E%3Cstop offset='.5' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2312c9e0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='12' fill='url(%23g)'/%3E%3Cg stroke='white' stroke-width='3.5' stroke-linecap='round' fill='white'%3E%3Cpath d='M18 20l14 12 14-12M18 44l14-12 14 12' fill='none'/%3E%3Ccircle cx='18' cy='20' r='4.5'/%3E%3Ccircle cx='46' cy='20' r='4.5'/%3E%3Ccircle cx='18' cy='44' r='4.5'/%3E%3Ccircle cx='46' cy='44' r='4.5'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" />
+  <link rel="stylesheet" href="css/site.css?v=202612151117" />
 </head>
-<body class="bg-gray-100 min-h-screen flex flex-col">
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="bg-blue-800 text-white">
-  <div class="container mx-auto flex justify-between items-center py-4 px-4">
-    <!-- Logo / Title -->
-    <div class="text-xl font-bold">
-      <a href="#">
-        <img src="./assets/img/icsml.jpg" alt="ICISML Logo" class="h-10">
+  <!-- ANNOUNCEMENT BAR (hidden). To switch on: uncomment, and set --ticker-height: 40px in css/site.css.
+  <div class="ticker" role="status" aria-live="polite">
+    <div class="ticker__track" aria-hidden="true">
+      Your announcement text here.
+    </div>
+    <div class="sr-only">Your announcement text here.</div>
+  </div>
+  -->
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="ICISAML 2027 home">
+        <img src="assets/img/icisaml-logo.png" srcset="assets/img/icisaml-logo@2x.png 2x" alt="ICISAML" width="175" height="40" class="brand__logo" />
       </a>
-
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="call-for-papers.html">Call for Papers</a></li>
+          <li><a href="publication.html" aria-current="page">Publication</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="authors.html">Authors</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="committee.html">Committee</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="menu-btn" type="button" aria-controls="mobile-nav" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <span class="sr-only">Open menu</span>
+      </button>
     </div>
-
-    <!-- Desktop Navigation -->
-    <nav class="hidden md:block">
-      <ul class="flex space-x-6">
-        <li><a href="index.html" class="hover:text-gray-300">Home</a></li>
-
-        <li><a href="call-for-papers.html" class="hover:text-gray-300">Call for Papers</a></li>
-        <li><a href="publication.html" class="hover:text-gray-300 underline">Publication</a></li>
-        <li><a href="registration.html" class="hover:text-gray-300">Registration</a></li>
-        <li><a href="authors.html" class="hover:text-gray-300">Authors</a></li>
-        <li><a href="speakers.html" class="hover:text-gray-300">Speakers</a></li>
-        <li><a href="committee.html" class="hover:text-gray-300">Committee</a></li>
-        <li><a href="contact.html" class="hover:text-gray-300">Contact</a></li>
-      </ul>
-    </nav>
-
-    <!-- Mobile Menu Button -->
-    <button
-            class="md:hidden focus:outline-none"
-            onclick="document.getElementById('mobile-menu').classList.toggle('hidden')"
-    >
-      <svg
-              class="w-6 h-6 text-white-800"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              viewBox="0 0 24 24"
-              xmlns="http://www.w3.org/2000/svg"
-      >
-        <path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16M4 12h16M4 19h16" />
-      </svg>
-
-    </button>
-  </div>
-</header>
-
-  <!-- Mobile Navigation -->
-  <div id="mobile-menu" class="bg-blue-900 text-white hidden">
-    <ul class="p-4 space-y-2">
-      <li><a href="index.html" class="block hover:bg-blue-800 p-2">Home</a></li>
-
-      <li><a href="call-for-papers.html" class="block hover:bg-blue-800 p-2">Call for Papers</a></li>
-      <li><a href="publication.html" class="block hover:bg-blue-800 p-2 underline">Publication</a></li>
-      <li><a href="registration.html" class="block hover:bg-blue-800 p-2">Registration</a></li>
-      <li><a href="authors.html" class="block hover:bg-blue-800 p-2">Authors</a></li>
-      <li><a href="speakers.html" class="block hover:bg-blue-800 p-2">Speakers</a></li>
-      <li><a href="committee.html" class="block hover:bg-blue-800 p-2">Committee</a></li>
-      <li><a href="contact.html" class="block hover:bg-blue-800 p-2">Contact</a></li>
+  </header>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="call-for-papers.html">Call for Papers</a></li>
+          <li><a href="publication.html" aria-current="page">Publication</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="authors.html">Authors</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="committee.html">Committee</a></li>
+          <li><a href="contact.html">Contact</a></li>
     </ul>
-  </div>
+  </nav>
 
-  <!-- Publication Information Section -->
-  <section class="bg-white py-10 shadow-sm">
-    <div class="container mx-auto px-4 text-center">
-      <h1 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">Publication Information</h1>
-      <p class="text-gray-700 max-w-3xl mx-auto">
-      <strong>Accepted papers will be submitted for inclusion into IEEE Xplore subject to meeting IEEE Xplore’s scope and quality requirements.</strong>
-      </p>
-    </div>
-  </section>
-
-  <!-- Journals / Publishers Showcase -->
-  <main class="py-10 flex-grow">
-    <div class="container mx-auto px-4">
-      <!-- SPECIAL ISSUES (hidden for now - restore when the 2027 special issues are confirmed)
-      <!&#45;&#45; Special Issues &#45;&#45;>
-      <h2 class="text-3xl font-bold text-blue-900 mb-2 text-center">Special Issues</h2>
-      <p class="text-gray-600 text-center mb-8">Selected extended papers will be considered for the following special issues.</p>
-
-      <div class="flex flex-wrap justify-center gap-8 mb-8">
-        <a href="https://www.eurekaselect.com/call-for-papers-detail/7601/specialissue/mostRecent"
-           target="_blank" rel="noopener"
-           class="bg-white shadow-lg rounded-lg overflow-hidden w-full max-w-sm hover:shadow-xl transition-shadow">
-          <img src="assets/img/kj.jpeg"
-               alt="Advances in Engineering Innovations and Patents for Artificial Intelligence, Sustainability, and Smart Systems &ndash; Recent Patents on Engineering"
-               class="w-full h-auto">
-          <div class="p-4 text-center">
-            <p class="font-semibold text-blue-900">Advances in Engineering Innovations and Patents for Artificial Intelligence, Sustainability, and Smart Systems</p>
-            <p class="text-sm text-gray-600 mt-1">Recent Patents on Engineering &middot; Bentham Science</p>
-            <span class="inline-block mt-3 text-sm text-blue-600 underline">View Call for Papers</span>
-          </div>
-        </a>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumbs"><a href="index.html">Home</a> / Publication</div>
+        <h1>Publication Information</h1>
       </div>
+    </section>
 
-      <p class="text-center text-gray-600 mb-8">More special issues will be announced for ICISML 2027.</p>
-      -->
+    <section class="section">
+      <div class="container">
+        <!-- SPECIAL ISSUES (hidden for now - restore when the 2027 special issues are confirmed)
+        <div class="section-head section-head--center">
+          <h2>Special Issues</h2>
+          <p>Selected extended papers will be considered for the following special issues.</p>
+        </div>
+        <div class="grid grid-3" style="max-width:420px;margin:0 auto 2rem;grid-template-columns:1fr">
+          <a class="card card--hover journal" href="https://www.eurekaselect.com/call-for-papers-detail/7601/specialissue/mostRecent" target="_blank" rel="noopener">
+            <img src="assets/img/kj.jpeg" alt="Advances in Engineering Innovations and Patents for Artificial Intelligence, Sustainability, and Smart Systems – Recent Patents on Engineering" />
+            <div class="journal__body">
+              <h3>Advances in Engineering Innovations and Patents for Artificial Intelligence, Sustainability, and Smart Systems</h3>
+              <p style="color:var(--muted);font-size:.93rem">Recent Patents on Engineering · Bentham Science</p>
+              <span style="font-weight:600">View Call for Papers →</span>
+            </div>
+          </a>
+        </div>
+        <p style="text-align:center;color:var(--muted)">More special issues will be announced for ICISAML 2027.</p>
+        -->
 
-      <p class="text-center text-gray-600 py-8">Further publication procedure for ICISML 2027 will be announced here.</p>
-      
-      <!-- ARCHIVED PUBLICATION CONTENT (Hidden for future reference) -->
-      <!--
-      <div class="flex flex-wrap justify-center gap-6">
-        <a href="https://app.jove.com/methods-collections/3805" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLIwdJWqtoRTDtuzyFFPjslrkLMmiHrHJ4Sw&s" alt="JoVE Special Issue" class="max-h-full max-w-full">
-        </a>
-        <a href="https://www.frontiersin.org/research-topics/71911/new-trends-in-ai-generated-media-and-security" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="https://images.crunchbase.com/image/upload/c_pad,f_auto,q_auto:eco,dpr_1/v1424183558/t1jvawqjclc4sygfwcgy.jpg" alt="Frontiers Special Issue" class="max-h-full max-w-full">
-        </a>
-        <a href="https://www.grss-ieee.org/wp-content/uploads/2025/04/cfp-Advances-in-Real-Time-Image-and-Video-Processing-Techniques-for-Remote-Sensing-Applications.pdf" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="https://ieeexplore.ieee.org/ielx8/4609443/10330207/10752091.jpg" alt="IEEE GRSS Special Issue" class="max-h-full max-w-full">
-        </a>
-        <a href="https://journals.stmjournals.com/jopc/" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="./assets/img/abc.jpeg" alt="IEEE GRSS Special Issue" class="max-h-full max-w-full">
-        </a>
-         <a href="https://bentham.manuscriptpoint.com/ENG/1/443055" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="https://bentham.manuscriptpoint.com/assets/images/journals/large/ENG-journal-cover.gif" alt="IEEE GRSS Special Issue" class="max-h-full max-w-full">
-        </a>
-        <a href="https://www.mdpi.com/journal/information/special_issues/196NJ0OUA1" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="https://pub.mdpi-res.com/img/journals/information-logo.png?8600e93ff98dbf14" alt="IEEE GRSS Special Issue" class="max-h-full max-w-full">
-        </a>
-         <a href="https://www.cabidigitallibrary.org/journal/ab/special-issues/precision-agriculture" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="assets/img/cabi.png" alt="IEEE GRSS Special Issue" class="max-h-full max-w-full">
-        </a>
-        <a href="https://www.mdpi.com/journal/information/special_issues/82ZIWUPNFW" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="https://pub.mdpi-res.com/img/journals/information-logo.png?8600e93ff98dbf14" alt="IEEE GRSS Special Issue" class="max-h-full max-w-full">
-        </a>
+        <div class="soon">
+          <h2>Coming Soon</h2>
+          <p>Further publication procedure for ICISAML 2027 will be announced here.</p>
+        </div>
 
-         <a href="https://www.sciencedirect.com/special-issue/324043/ai-driven-integration-of-terrestrial-and-non-terrestrial-networks-foundations-methodologies-and-applications" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="assets/img/x2c.jpg" alt="IEEE GRSS Special Issue" class="max-h-full max-w-full">
-        </a>
-          <a href="https://www.eurekaselect.com/call-for-papers-detail/7601/specialissue/mostRecent" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="assets/img/kj.jpeg" alt="IEEE GRSS Special Issue" class="max-h-full max-w-full">
-        </a>
-         </a>
-          <a href="https://www.igi-global.com/calls-for-papers/international-journal-embedded-real-time/1162" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="assets/img/ije.webp" alt="IEEE GRSS Special Issue" class="max-h-full max-w-full">
-        </a>
-         </a>
-          <a href="https://www.eurekaselect.com/call-for-papers-detail/7580/specialissue/mostRecent" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="assets/img/kbkb.jpeg" alt="IEEE GRSS Special Issue" class="max-h-full max-w-full">
-        </a>
-
-
-          <a href="https://pesjournal.net/" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="http://pesjournal.net/images/icons/pes.jpg" alt="IEEE GRSS Special Issue" class="max-h-full max-w-full">
-        </a>
-
-
-           <a href="https://www.overleaf.com/latex/templates/aip-conference-proceedings/fpznwrhxkkpp" class="bg-white shadow rounded-lg p-4 w-40 h-52 flex items-center justify-center">
-          <img src="./assets/img/format.jpeg" alt="IEEE GRSS Special Issue" class="max-h-full max-w-full">
-        </a>
-        
+        <!-- ARCHIVED PUBLICATION CONTENT (previous edition's journal list, hidden for future reference)
+        <div class="journal-logos" style="margin-top:3rem">
+          <a href="https://app.jove.com/methods-collections/3805"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLIwdJWqtoRTDtuzyFFPjslrkLMmiHrHJ4Sw&s" alt="JoVE Special Issue"></a>
+          <a href="https://www.frontiersin.org/research-topics/71911/new-trends-in-ai-generated-media-and-security"><img src="https://images.crunchbase.com/image/upload/c_pad,f_auto,q_auto:eco,dpr_1/v1424183558/t1jvawqjclc4sygfwcgy.jpg" alt="Frontiers Special Issue"></a>
+          <a href="https://journals.stmjournals.com/jopc/"><img src="assets/img/abc.jpeg" alt="STM Journals"></a>
+          <a href="https://bentham.manuscriptpoint.com/ENG/1/443055"><img src="https://bentham.manuscriptpoint.com/assets/images/journals/large/ENG-journal-cover.gif" alt="Recent Patents on Engineering"></a>
+          <a href="https://www.mdpi.com/journal/information/special_issues/196NJ0OUA1"><img src="https://pub.mdpi-res.com/img/journals/information-logo.png?8600e93ff98dbf14" alt="MDPI Information"></a>
+          <a href="https://www.cabidigitallibrary.org/journal/ab/special-issues/precision-agriculture"><img src="assets/img/cabi.png" alt="CABI Special Issue"></a>
+          <a href="https://www.mdpi.com/journal/information/special_issues/82ZIWUPNFW"><img src="https://pub.mdpi-res.com/img/journals/information-logo.png?8600e93ff98dbf14" alt="MDPI Information"></a>
+          <a href="https://www.sciencedirect.com/special-issue/324043/ai-driven-integration-of-terrestrial-and-non-terrestrial-networks-foundations-methodologies-and-applications"><img src="assets/img/x2c.jpg" alt="ScienceDirect Special Issue"></a>
+          <a href="https://www.eurekaselect.com/call-for-papers-detail/7601/specialissue/mostRecent"><img src="assets/img/kj.jpeg" alt="Recent Patents on Engineering Special Issue"></a>
+          <a href="https://www.igi-global.com/calls-for-papers/international-journal-embedded-real-time/1162"><img src="assets/img/ije.webp" alt="IGI Global Special Issue"></a>
+          <a href="https://www.eurekaselect.com/call-for-papers-detail/7580/specialissue/mostRecent"><img src="assets/img/kbkb.jpeg" alt="Bentham Special Issue"></a>
+          <a href="https://pesjournal.net/"><img src="http://pesjournal.net/images/icons/pes.jpg" alt="PES Journal"></a>
+          <a href="https://www.overleaf.com/latex/templates/aip-conference-proceedings/fpznwrhxkkpp"><img src="assets/img/format.jpeg" alt="AIP Conference Proceedings template"></a>
+        </div>
+        -->
       </div>
-      -->
-
-    </div>
+    </section>
   </main>
 
-
-  <!-- Footer -->
-  <footer class="bg-blue-800 text-white py-4 w-full  bottom-0">
-    <div class="container mx-auto px-4 text-center">
-      <p>&copy; <span id="currentYear"></span> ICISML. All Rights Reserved.</p>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+        <img src="assets/img/icisaml-logo.png" srcset="assets/img/icisaml-logo@2x.png 2x" alt="ICISAML" width="175" height="40" class="brand__logo" />
+      </a>
+          <p style="margin-top:1rem">1st International Conference on Intelligent Systems and Advanced Machine Learning (Hybrid Mode).</p>
+        </div>
+        <div>
+          <h4>Conference</h4>
+          <ul>
+            <li><a href="call-for-papers.html">Call for Papers</a></li>
+            <li><a href="authors.html">Author Guidelines</a></li>
+            <li><a href="publication.html">Publication</a></li>
+            <li><a href="registration.html">Registration</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>People</h4>
+          <ul>
+            <li><a href="speakers.html">Keynote Speakers</a></li>
+            <li><a href="committee.html">Committee</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Venue</h4>
+          <p>University of Florida<br />Gainesville, FL 32611, USA</p>
+          <p><a href="mailto:icisml2027@psit.ac.in">icisml2027@psit.ac.in</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2027 ICISAML. All Rights Reserved.</span>
+        <span>10–11 September 2027 · University of Florida, Gainesville, USA</span>
+      </div>
     </div>
   </footer>
-  <script>
-    document.getElementById('currentYear').textContent = new Date().getFullYear()+1;
-  </script>
+
+  <script src="js/site.js?v=202612151117"></script>
 </body>
 </html>
